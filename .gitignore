@@ -1,0 +1,9 @@
+node_modules/
+savebite/node_modules/
+.env
+savebite/.env
+data/*.db
+savebite/data/*.db
+savebite/data/*.db-shm
+savebite/data/*.db-wal
+.DS_Store

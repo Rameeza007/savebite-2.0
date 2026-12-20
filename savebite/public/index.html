@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SaveBite: Reduce Food Waste, Feed Communities</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page">
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <svg class="brand-leaf" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M28 3C14 3 5 9.5 5 19c0 1.7.3 3.2.9 4.5L2 28l1.9 1.4 3.9-4.2c1.7 1.1 3.7 1.6 5.9 1.6C23 26.8 28 15 28 3Z"/></svg>
+        SaveBite
+      </a>
+      <nav class="nav" id="nav" aria-label="Main"></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Share surplus food. Nourish your community.</h1>
+          <p class="lead">SaveBite connects local donors with nearby receivers so good food reaches people instead of landfills.</p>
+          <div class="actions">
+            <a class="btn" href="auth.html#register-donor">Donate Food</a>
+            <a class="btn accent" href="auth.html#register-receiver">Find Food</a>
+          </div>
+          <p class="hero-tagline">No food wasted. No one left hungry.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Fresh Surplus Ready to Share</h2>
+        <p class="sub">From bakery loaves to hot community meals, every kilogram counts.</p>
+        <div id="home-carousel"></div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <h2>How It Works</h2>
+        <p class="sub">Three simple steps from surplus to shared meal.</p>
+        <ol class="steps">
+          <li>
+            <div class="step-num">1</div>
+            <h3>Sign Up</h3>
+            <p>Create an account as a food donor or receiver in seconds.</p>
+          </li>
+          <li>
+            <div class="step-num">2</div>
+            <h3>List or Browse</h3>
+            <p>Donors post surplus food; receivers browse available listings.</p>
+          </li>
+          <li>
+            <div class="step-num">3</div>
+            <h3>Connect &amp; Pick Up</h3>
+            <p>Accept a request, share pickup details, and mark it collected.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <a class="brand" href="index.html" style="font-size:1.25rem; color:var(--ink); margin-bottom:6px;">
+        <svg class="brand-leaf" viewBox="0 0 32 32" aria-hidden="true" style="width:24px;height:24px;color:var(--green);"><path fill="currentColor" d="M28 3C14 3 5 9.5 5 19c0 1.7.3 3.2.9 4.5L2 28l1.9 1.4 3.9-4.2c1.7 1.1 3.7 1.6 5.9 1.6C23 26.8 28 15 28 3Z"/></svg>
+        SaveBite
+      </a>
+      <div>Community Food Redistribution Platform</div>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/carousel.js"></script>
+  <script>
+    document.getElementById('home-carousel').appendChild(
+      createFoodCarousel([
+        { src: 'images/food-produce.jpg', alt: 'Fresh vegetables and fruits in a wooden crate', title: 'Fresh Produce', caption: 'Seasonal fruits and vegetables from local markets and kitchens.' },
+        { src: 'images/food-bakery.jpg', alt: 'Artisan sourdough bread and pastries', title: 'Bakery &amp; Bread', caption: 'End-of-day loaves, rolls, and pastries ready for pickup.' },
+        { src: 'images/food-meals.jpg', alt: 'Wholesome packed community meal bowls', title: 'Prepared Meals', caption: 'Nutritious hot meals packaged for community distribution.' },
+      ])
+    );
+  </script>
+</body>
+</html>

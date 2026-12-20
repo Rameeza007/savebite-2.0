@@ -1,0 +1,25 @@
+{
+  "name": "savebite",
+  "version": "1.0.0",
+  "description": "SaveBite: a web-based food donation and redistribution platform with optional ESP32 sensor readings",
+  "main": "server.js",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js",
+    "simulate": "node iot/simulate-sensor.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^12.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.env
+data/*.db
+data/*.db-shm
+data/*.db-wal
+iot/esp32_savebite/secrets.h
+.DS_Store

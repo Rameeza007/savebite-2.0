@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign In or Register — SaveBite</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <svg class="brand-leaf" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M28 3C14 3 5 9.5 5 19c0 1.7.3 3.2.9 4.5L2 28l1.9 1.4 3.9-4.2c1.7 1.1 3.7 1.6 5.9 1.6C23 26.8 28 15 28 3Z"/></svg>
+        SaveBite
+      </a>
+      <nav class="nav" id="nav" aria-label="Main"></nav>
+    </div>
+  </header>
+
+  <main class="auth-split">
+    <section class="auth-visual">
+      <img src="images/hero-share.jpg" alt="Hands sharing a bowl of fresh food">
+      <div class="auth-visual-copy">
+        <h1>Every shared meal builds a stronger neighborhood.</h1>
+        <p>Join as a Donor to list surplus food, or as a Receiver to request pickups nearby.</p>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-box">
+        <div class="mode-tabs" role="tablist">
+          <button type="button" class="tab-btn active" id="tab-login">Login</button>
+          <button type="button" class="tab-btn" id="tab-register">Register</button>
+        </div>
+
+        <div class="role-tabs" role="tablist" aria-label="Account role">
+          <button type="button" class="tab-btn active" id="role-donor" data-role="donor">
+            <span aria-hidden="true">&#127858;</span> Donor
+          </button>
+          <button type="button" class="tab-btn" id="role-receiver" data-role="receiver">
+            <span aria-hidden="true">&#129309;</span> Receiver
+          </button>
+        </div>
+
+        <div id="auth-error" class="notice error" style="display:none"></div>
+
+        <form id="auth-form">
+          <div class="field" id="name-field" style="display:none">
+            <label for="a-name">Full name</label>
+            <input type="text" id="a-name" autocomplete="name" placeholder="e.g. Priya Sharma">
+          </div>
+          <div class="field">
+            <label for="a-email">Email</label>
+            <input type="email" id="a-email" autocomplete="email" required placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="a-password">Password</label>
+            <input type="password" id="a-password" autocomplete="current-password" required minlength="6" placeholder="At least 6 characters">
+          </div>
+          <button type="submit" class="btn" id="auth-submit" style="width:100%">Log in as Donor</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
